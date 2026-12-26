@@ -1,10 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { ActivatedRoute, Router } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { Photo } from '../../models/photo.interface';
 import { Photos } from '../../services/photos';
 
 @Component({
-  imports: [],
+  imports: [RouterLink],
   selector: 'app-photos-detail',
   styleUrl: './photos-detail.scss',
   templateUrl: './photos-detail.html',
